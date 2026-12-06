@@ -18,10 +18,17 @@ I'm passionate about technology, programming, and software development. I enjoy 
 
 ### 🛠️ Technologies I've Worked With
 
-- **Languages:** HTML, CSS, JavaScript, Java, PHP
-- **Frameworks:** React, Next.js
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code, Figma
+- **💻 Programming Languages:** HTML, CSS, JavaScript, Java, PHP
+- **🌐 Frameworks & Libraries:** React, Next.js
+- **🗄️ Database:** MySQL
+- **🔧 Tools:** Git, GitHub, VS Code, Figma
+
+- 🌱 Currently Learning
+
+Java Object-Oriented Programming (OOP)
+React and Next.js
+Improving PHP and MySQL development skills
+
 
 ### 🌟 Featured Projects
 
