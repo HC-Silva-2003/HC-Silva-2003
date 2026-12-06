@@ -16,7 +16,7 @@ I'm passionate about technology, programming, and software development. I enjoy 
 - 🔭 Working on academic and personal development projects
 - 🤝 Always open to learning and collaborating
 
-### 🛠️ Technologies I've Worked With
+### 🛠️ Technologies & Tools
 
 - **💻 Programming Languages:** HTML, CSS, JavaScript, Java, PHP
 - **🌐 Frameworks & Libraries:** React, Next.js
