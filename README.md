@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Chathurya Silva 👋
 
-<!--
-**HC-Silva-2003/HC-Silva-2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Information Technology Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing Information Technology at the **Institute of Technology, University of Moratuwa (ITUM), Sri Lanka**.
+
+I'm passionate about technology, programming, and software development. I enjoy learning new technologies, building practical projects, and improving my problem-solving skills.
+
+### 🚀 About Me
+
+- 🎓 IT Student at ITUM
+- 💻 Interested in Web Development and Software Engineering
+- 🌱 Currently learning Java OOP, PHP, and modern web technologies
+- 🔭 Working on academic and personal development projects
+- 🤝 Always open to learning and collaborating
+
+### 🛠️ Technologies I've Worked With
+
+- **Languages:** HTML, CSS, JavaScript, Java, PHP
+- **Frameworks:** React, Next.js
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, Figma
+
+### 🌟 Featured Projects
+
+**1. LaborConnect**
+
+A web application designed to connect customers with skilled workers.
+
+[View Project](https://github.com/HC-Silva-2003/LaborConnect)
+
+**2. Azure Coast Villa**
+
+A dynamic coastal villa and room booking management system.
+
+[View Project](https://github.com/HC-Silva-2003/Azure-Coast-Villa)
+
+### 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/chathurya-silva-6357aa374/)
+- [GitHub](https://github.com/HC-Silva-2003)
+
+---
+
+⭐ *Learning, building, and growing one step at a time.*
