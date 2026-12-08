@@ -61,6 +61,6 @@ A dynamic coastal villa and room booking management system.
 - Status: Completed
 - Topics: Git fundamentals and version control
 
-📄 [View Achievement (PDF)](assets/achievements/Achievements%20-%20chathurysilva-9130%20_%20Microsoft%20Learn.pdf)
+📄 [View Achievement (PDF)](https://github.com/HC-Silva-2003/HC-Silva-2003/blob/main/assets/achievements/Achievements%20-%20chathuryasilva-9130%20_%20Microsoft%20Learn.pdf)
 
 ⭐ *Learning, building, and growing one step at a time.*
