@@ -51,4 +51,16 @@ A dynamic coastal villa and room booking management system.
 
 ---
 
+## 🏆 Learning Achievements
+
+### Microsoft Learn
+
+**Introduction to Git**
+
+- Platform: Microsoft Learn
+- Status: Completed
+- Topics: Git fundamentals and version control
+
+📄 [View Achievement (PDF)](assets/achievements/Achievements%20-%20chathurysilva-9130%20_%20Microsoft%20Learn.pdf)
+
 ⭐ *Learning, building, and growing one step at a time.*
